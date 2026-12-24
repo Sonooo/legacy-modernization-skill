@@ -1,0 +1,7 @@
+{
+  "status": "pending",
+  "approved_by": null,
+  "approved_at": null,
+  "notes": "Review MODERNIZATION_PLAN.md before running Stage 6 (build/development).",
+  "plan_path": "outputs/plan/MODERNIZATION_PLAN.md"
+}
